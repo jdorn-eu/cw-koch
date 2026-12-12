@@ -1,0 +1,17 @@
+Koch Drill
+
+The Morse timing model and character table are based on established Morse practice and were
+cross-checked against jscwlib by Fabian Kurz, DJ5CW:
+
+  https://fkurz.net/ham/jscwlib.html
+  https://git.fkurz.net/dj1yfk/jscwlib
+
+jscwlib is distributed under the MIT license. No jscwlib source is vendored in this project; the
+Morse code table and PARIS timing constants are factual standards. If jscwlib-derived code is
+added later, retain its copyright and MIT license notice here.
+
+The LCWO Koch character order is used as the default configuration. LCWO itself is a separate
+project: https://lcwo.net/
+
+Koch / E13, M32, and ADFGVX character order data are based on cwkoch.lua by Hanno Behrens
+(https://github.com/silizium/crypto), filtered to this project's fixed 41-character repertoire.
